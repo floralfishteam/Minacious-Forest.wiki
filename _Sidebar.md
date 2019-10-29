@@ -1,1 +1,1 @@
-[Home](https://github.com/floralfishteam/Minacious-Forest/wiki)
+[Home + Story Premise](https://github.com/floralfishteam/Minacious-Forest/wiki)
