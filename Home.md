@@ -1,0 +1,1 @@
+Welcome, here you can find a general out-view of things in the game.
