@@ -1,1 +1,7 @@
 Welcome, here you can find a general out-view of things in the game.
+
+**MAIN STORY**
+
+Basis of story (as quoted from Rein):
+The story talks about this 15 years old boy (in this game/story we've been talking about) that WAS a human, he has been walking around his home village, went over to his father's and mother's bakery and kept asking his father some questions about magic and stuff, this little boyo by the end of his questions asked "Dad, what's up with that one Minacious Forest?", his father told him not to ever step a foot on that forest and to stay away from it, no one knows the chaos that's in there. The kid was playing around with his football and he kicked it so hard that it fell off a cliff, the boy wondered where it went and found out that it went in a really dark looking forest, but he DIDN'T know how that Minacious Forest that his father told him about looked like, so he tried to find a way to go under the cliff and unto the forest. So basically yeah he walked through the forest, looking for his soccer ball and found this really weird looking heart necklace, it looked elegant and dark, he basically opened it and yeah he got sucked
+into the necklace, that was basically some sort of portal. He ended up getting transported to a completely colorful and blooming realm, and so goes on the story. And what I mean by "he was a human" is that after being transported into that portal, he became a spirit magician. Like, some sort of fantasy world.
